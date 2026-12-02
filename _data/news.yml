@@ -5,8 +5,8 @@
 #     content_zh: "Chinese translation with preserved [links](url)"
 
 - date: "2026-12-01"
-  content: "Paper [SP-Survey: An Open-source Platform and Template Library for Visual Assessment of Urban Environments](/publications/) accepted in *Environment and Planning B: Urban Analytics and City Science*. The [SP-Survey](https://sp-survey.org) template library has grown to 400+ surveys."
-  content_zh: "论文 [SP-Survey: An Open-source Platform and Template Library for Visual Assessment of Urban Environments](/publications/) 被 *Environment and Planning B: Urban Analytics and City Science* 接收。[SP-Survey](https://sp-survey.org) 模板库已超过 400 份问卷。"
+  content: "[SP-Survey](/publications/) paper accepted in *Environment and Planning B*; template library now 400+ surveys."
+  content_zh: "[SP-Survey](/publications/) 论文被 *Environment and Planning B* 接收，模板库已超 400 份问卷。"
 
 - date: "2026-10-26"
   content: "[Nan Bai](https://www.tudelft.nl/staff/n.bai), Assistant Professor at [TU Delft](https://www.tudelft.nl/), visited the [Urban Analytics Lab](https://ual.sg/)."
