@@ -4,6 +4,10 @@
 #     content: "Markdown content with [links](url)"
 #     content_zh: "Chinese translation with preserved [links](url)"
 
+- date: "2026-12-03"
+  content: "[Heat Resilience in Sight](/publications/) accepted as a poster at the *NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning*."
+  content_zh: "[Heat Resilience in Sight](/publications/) 被 *NeurIPS 2026 Tackling Climate Change with Machine Learning* 研讨会接收为海报论文。"
+
 - date: "2026-12-01"
   content: "[SP-Survey](/publications/) paper accepted in *Environment and Planning B*; template library now 400+ surveys."
   content_zh: "[SP-Survey](/publications/) 论文被 *Environment and Planning B* 接收，模板库已超 400 份问卷。"
