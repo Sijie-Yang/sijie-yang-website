@@ -37,8 +37,8 @@ events:
     category: "meeting"
     images:
       - image: "261204_1.jpg"
-        caption: "Peter Sijie Yang, Prof. Xiaowei Xu, and Haoxi Yuan (left to right)"
-        caption_zh: "左起：杨思杰、徐小卫老师、袁浩晰"
+        caption: "Me, Prof. Xiaowei Xu, and Haoxi Yuan (left to right)"
+        caption_zh: "左起：我、徐小卫老师、袁浩晰"
   - date: "2026-10-28"
     title: "Koichi Ito's PhD graduation dinner"
     title_zh: "Koichi Ito 的博士毕业聚餐"
