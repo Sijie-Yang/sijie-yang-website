@@ -31,6 +31,14 @@
 #         caption_zh: "与同事交流"
 
 events:
+  - date: "2026-12-04"
+    title: "With Dr. Xiaowei Xu at NUS"
+    title_zh: "与徐小卫老师在新加坡国立大学合影"
+    category: "meeting"
+    images:
+      - image: "261204_1.jpg"
+        caption: "Me, Dr. Xiaowei Xu, and Haoxi Yuan (left to right)"
+        caption_zh: "左起：我、徐小卫老师、袁浩晰"
   - date: "2026-10-28"
     title: "Koichi Ito's PhD graduation dinner"
     title_zh: "Koichi Ito 的博士毕业聚餐"
