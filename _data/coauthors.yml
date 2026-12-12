@@ -5,6 +5,8 @@
 "Liu":
   - firstname: ["Pengyuan"]
     url: https://ual.sg/author/pengyuan-liu/
+  - firstname: ["Haixiao"]
+    url: https://ual.sg/author/liu-haixiao/
 
 "Biljecki":
   - firstname: ["Filip"]
@@ -29,6 +31,10 @@
 "Li":
   - firstname: ["Wenjing"]
     url: https://www.linkedin.com/in/li-wenjing-4283a1207/?originalSubdomain=jp
+  - firstname: ["Wenpei"]
+    url: https://ual.sg/author/wenpei-li/
+  - firstname: ["Jiatong"]
+    url: https://ual.sg/author/jiatong-li/
 
 "Psarra":
   - firstname: ["Sophia"]
@@ -45,3 +51,43 @@
 "Peng":
   - firstname: ["Chucai"]
     url: https://www.researchgate.net/profile/Chucai-Peng
+
+"Wei":
+  - firstname: ["Xiaobing"]
+    url: https://ual.sg/author/xiaobing-wei/
+
+"Sun":
+  - firstname: ["Hongping"]
+    url: https://ual.sg/author/hongping-sun/
+
+"García":
+  - firstname: ["Daniela R.", "Daniela"]
+    url: https://ual.sg/author/daniela-resendiz/
+
+"Liang":
+  - firstname: ["Xiucheng"]
+    url: https://ual.sg/author/xiucheng-liang/
+
+"Gu":
+  - firstname: ["Youlong"]
+    url: https://ual.sg/author/youlong-gu/
+
+"Quintana":
+  - firstname: ["Matias"]
+    url: https://ual.sg/author/matias-quintana/
+
+"Ito":
+  - firstname: ["Koichi"]
+    url: https://ual.sg/author/koichi-ito/
+
+"Torkko":
+  - firstname: ["Jussi"]
+    url: https://ual.sg/author/jussi-torkko/
+
+"Abdelrahman":
+  - firstname: ["Mahmoud"]
+    url: https://ual.sg/author/mahmoud-abdelrahman/
+
+"Zhu":
+  - firstname: ["Yihan"]
+    url: https://ual.sg/author/yihan-zhu/
