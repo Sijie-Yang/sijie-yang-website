@@ -4,6 +4,10 @@
 #     content: "Markdown content with [links](url)"
 #     content_zh: "Chinese translation with preserved [links](url)"
 
+- date: "2026-12-12"
+  content: "[SP-Survey](https://doi.org/10.1177/23998083261516170) is now published online in *Environment and Planning B: Urban Analytics and City Science*."
+  content_zh: "[SP-Survey](https://doi.org/10.1177/23998083261516170) 论文已在 *Environment and Planning B: Urban Analytics and City Science* 在线发表。"
+
 - date: "2026-12-03"
   content: "[Heat Resilience in Sight](/publications/) accepted at a *NeurIPS 2026* workshop."
   content_zh: "[Heat Resilience in Sight](/publications/) 被 *NeurIPS 2026* 研讨会接收。"
