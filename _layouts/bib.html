@@ -91,7 +91,14 @@
           {%- endif -%}
           {%- assign more_authors_show = '' -%}
           {%- for author in entry.author_array offset: author_array_limit -%}
-            {%- assign more_authors_show = more_authors_show | append: author.first | append: " " | append: author.last -%}
+            {%- assign more_first_clean = author.first | remove: "¶" | remove: "&" | remove: "*" | remove: "†" | remove: "^" -%}
+            {%- assign more_last_clean = author.last | remove: "¶" | remove: "&" | remove: "*" | remove: "†" | remove: "^" -%}
+            {%- assign more_authors_show = more_authors_show | append: more_first_clean | append: " " | append: more_last_clean -%}
+            {%- if author.first contains "*" or author.last contains "*" -%}
+              {%- assign more_authors_show = more_authors_show | append: "*" -%}
+            {%- elsif author.first contains "†" or author.last contains "†" -%}
+              {%- assign more_authors_show = more_authors_show | append: "†" -%}
+            {%- endif -%}
             {%- unless forloop.last -%}
               {%- assign more_authors_show = more_authors_show | append: ", " -%}
             {%- endunless -%}
