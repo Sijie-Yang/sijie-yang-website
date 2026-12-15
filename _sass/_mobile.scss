@@ -1,0 +1,391 @@
+/*******************************************************************************
+ * Mobile polish
+ *
+ * Everything here is scoped to phone / tablet widths (or to touch and
+ * reduced-motion media queries), so the desktop layout is unchanged.
+ *
+ * Motion rules: animate only transform and opacity, keep UI motion at or
+ * under 300ms with a strong ease-out, and honour prefers-reduced-motion.
+ ******************************************************************************/
+
+$phone: 575.98px;
+$below-lg: 991.98px;
+$ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+
+/* Below the lg breakpoint the CV sidebar stacks on top of the page. Turn it
+   into a single scrollable row of section links instead of a full-height
+   sticky column that leaves a screen of blank space. */
+@media (max-width: $below-lg) {
+  #toc-sidebar {
+    position: static;
+    top: auto;
+    height: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin: 0 0 1rem;
+    padding-left: 0 !important;
+    border-bottom: 1px solid var(--global-divider-color);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav.cv-toc {
+      flex-direction: row !important;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+    }
+
+    .nav > li > a,
+    .nav > li > a.active {
+      padding: 0.6rem 0.75rem;
+      border-left: 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav > li:first-child > a {
+      padding-left: 0;
+    }
+
+    .nav > li > a.active {
+      border-bottom-color: var(--global-theme-color);
+    }
+  }
+
+  .cv-main-content {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: $phone) {
+
+  /* ---------- Chrome: navbar and footer ---------- */
+
+  // Solid bar so the open menu does not show the page through it.
+  .navbar {
+    opacity: 1;
+  }
+
+  .navbar.navbar-light .navbar-nav .nav-item .nav-link {
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+  }
+
+  // Keep the language switch on the same right edge as the menu items.
+  .navbar.navbar-light .navbar-nav .nav-item.lang-switch-nav {
+    justify-content: flex-end;
+  }
+
+  // Replace Bootstrap's height animation with a short fade + slide.
+  .navbar .collapsing {
+    transition: none;
+  }
+
+  .navbar .navbar-collapse.show {
+    animation: mobile-menu-in 200ms $ease-out-strong;
+  }
+
+  .navbar-toggler .icon-bar {
+    transition: transform 200ms $ease-out-strong, opacity 200ms $ease-out-strong;
+  }
+
+  // The fixed footer took ~50px of every screen; let it sit at the end.
+  body.fixed-top-nav {
+    padding-bottom: 0;
+  }
+
+  footer.fixed-bottom {
+    position: static;
+    margin-top: 3rem;
+  }
+
+  /* ---------- Typography ---------- */
+
+  .post-header {
+    margin-bottom: 1.5rem;
+  }
+
+  body h1.post-title,
+  .post-title {
+    font-size: 2rem;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  .post .post-content {
+    h2 { font-size: 1.5rem; margin-top: 1.75rem; }
+    h3 { font-size: 1.25rem; }
+  }
+
+  /* ---------- Home ---------- */
+
+  // Photo and address side by side, text below at full width.
+  .article-container {
+    display: block;
+  }
+
+  .profile-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+    margin: 0 0 1.25rem;
+
+    figure {
+      flex: 0 0 104px;
+      margin: 0;
+    }
+
+    .smaller-image {
+      float: none;
+      width: 104px;
+      margin-bottom: 0;
+    }
+
+    .address {
+      padding-top: 0 !important;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: var(--global-text-color-light);
+
+      p {
+        margin: 0;
+      }
+    }
+  }
+
+  // Justified text leaves wide gaps on a narrow column; 12.8px is too small.
+  .about-body {
+    text-align: left;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+
+    ul {
+      padding-left: 1.25rem;
+    }
+  }
+
+  .social {
+    .contact-icons {
+      font-size: 1.75rem;
+    }
+  }
+
+  // Show a slice of the next card so the row reads as scrollable.
+  .research-slide,
+  .gallery-slide {
+    flex-basis: 82%;
+
+    img {
+      height: 180px;
+    }
+  }
+
+  .research-slider,
+  .gallery-slider {
+    scroll-padding-left: 0;
+  }
+
+  /* ---------- News (home + news page) ---------- */
+
+  // Stack the date above each item, like the blog list.
+  .news table.table {
+    tr,
+    th,
+    td {
+      display: block;
+    }
+
+    tr {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+
+    tr:last-child {
+      border-bottom: 0;
+    }
+
+    th {
+      padding: 0 0 0.15rem;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--global-text-color-light);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 0;
+      line-height: 1.5;
+    }
+  }
+
+  /* ---------- Publications (page + selected on home) ---------- */
+
+  .publications {
+    h2.bibliography {
+      font-size: 1.5rem;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    ol.bibliography li {
+      margin-bottom: 1.5rem;
+
+      > .row,
+      .row {
+        margin-left: 0;
+        margin-right: 0;
+      }
+
+      .col-sm-1-5,
+      .col-sm-8-5 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      .preview {
+        width: 120px;
+        min-width: 0;
+        max-width: 120px;
+      }
+
+      .col-sm-1-5 figure {
+        margin-bottom: 0.75rem;
+      }
+
+      .badges:empty {
+        display: none;
+      }
+
+      .title {
+        font-size: 1rem;
+        line-height: 1.35;
+        margin-bottom: 0.25rem;
+      }
+
+      .author,
+      .periodical {
+        line-height: 1.5;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.4rem;
+        margin-top: 0.5rem;
+
+        a.btn,
+        a {
+          margin: 0 !important;
+        }
+
+        a.btn {
+          min-height: 32px;
+          display: inline-flex;
+          align-items: center;
+        }
+      }
+    }
+  }
+
+  /* ---------- Filter chips (publications, press, projects) ---------- */
+
+  body .pub-filter .filter-btn,
+  body .press-filter .filter-btn,
+  body .projects .filter-btn {
+    min-height: 32px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.75rem;
+  }
+
+  /* ---------- Projects ---------- */
+
+  .projects {
+    .grid-sizer,
+    .grid-item {
+      width: 100%;
+    }
+
+    .grid-item .card {
+      width: 100%;
+    }
+
+    h2.category {
+      font-size: 1.5rem;
+    }
+  }
+
+  /* ---------- CV ---------- */
+
+  .cv .card.p-3 {
+    padding: 1rem 0.85rem !important;
+  }
+
+  .cv .list-group-item {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .cv .cv-floating-year {
+    margin-bottom: 0.35rem;
+  }
+
+  .cv-main-content .items {
+    padding-left: 0;
+  }
+
+  .cv .list-group-item li,
+  .cv .table-cv td {
+    line-height: 1.45;
+  }
+
+  /* ---------- Blog post ---------- */
+
+  .post .post-content {
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    pre,
+    table {
+      max-width: 100%;
+      overflow-x: auto;
+    }
+  }
+}
+
+@keyframes mobile-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* No hover lift on touch screens: a tap leaves it stuck. */
+@media (hover: none) {
+  .research-slide:hover,
+  .gallery-slide:hover {
+    transform: none;
+  }
+}
+
+/* Respect the system "reduce motion" setting everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -168,6 +168,11 @@
   flex: 1; /* 主内容使用剩下的70%的宽度 */
 }
 
+.about-body {
+  text-align: justify;
+  font-size: 0.8em;
+}
+
 .news-title {
   display: block;   /* 将链接元素转换为块级元素 */
   margin-top: -100px;  /* 调整为你想要的距离 */
