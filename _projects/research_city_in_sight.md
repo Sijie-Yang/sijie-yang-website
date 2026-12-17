@@ -10,7 +10,7 @@ img: assets/research/City_In_Sight_Cover.png
 importance: 2
 category: research
 year: 2023 - present
-related_publications: peng2026citylandscape, yang2025thermal, yang2023role
+related_publications: yang2026heatresilience, peng2026citylandscape, yang2025thermal, yang2023role
 content_zh: |
   大多数城市分析仍从外部*俯视*城市——卫星图、路网、用地斑块。**城市在眼前**提出一个互补问题：从人们真实居住、行走与停留的位置看，城市是什么样、感受如何？该研究将城市视觉体验视为可测量、可制图、可回馈规划与设计的对象，而非形态或房价分析的装饰性附庸。
 

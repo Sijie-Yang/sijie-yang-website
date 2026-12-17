@@ -10,7 +10,7 @@ img: assets/research/Thermal_Cover.png
 importance: 1
 category: research
 year: 2023 - present
-related_publications: yang2025thermal
+related_publications: yang2026heatresilience, yang2025thermal
 content_zh: |
   街景塑造着城市有多热、多舒适的主观感受，但在整个片区尺度上测量这种潜力，长期依赖缓慢、昂贵的外业调查。**热舒适可供性**研究：街景影像中已有的视觉信息，能否作为热舒适潜力的可扩展代理——连接人们所见与他们可能在户外体验到什么。
 
