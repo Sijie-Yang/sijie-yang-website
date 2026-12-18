@@ -229,12 +229,18 @@
               {% endif %}
               ></span>
             {%- endif %}
-            {%- if site.badges.dimensions_badge %}
+            {%- assign arxiv_id = entry.arxiv -%}
+            {%- if arxiv_id == nil and entry.html contains 'arxiv.org/abs/' -%}
+              {%- assign arxiv_id = entry.html | split: 'arxiv.org/abs/' | last | split: 'v' | first -%}
+            {%- endif -%}
+            {%- if site.badges.dimensions_badge and entry.doi or site.badges.dimensions_badge and entry.pmid or site.badges.dimensions_badge and entry.dimensions or site.badges.dimensions_badge and arxiv_id %}
               <span class="__dimensions_badge_embed__"
               {% if entry.doi %}
                 data-doi="{{ entry.doi }}"
-              {% else if entry.pmid %}
+              {% elsif entry.pmid %}
                 data-pmid="{{ entry.pmid }}"
+              {% elsif arxiv_id %}
+                data-doi="10.48550/arXiv.{{ arxiv_id }}"
               {% else %}
                 data-id="{{ entry.dimensions }}"
               {% endif %}
