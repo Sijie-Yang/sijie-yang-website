@@ -31,12 +31,12 @@ featured_research:
     link: "https://thermal-affordance.ual.sg"
   - title: "Street Perception on Housing Price"
     title_zh: "街景感知与房价"
-    image: "about/street-perception-on-housing-price.png"
-    link: "https://www.researchgate.net/publication/371737031_The_Role_of_Subjective_Perceptions_and_Objective_Measurements_of_the_Urban_Environment_in_Explaining_House_Prices_in_Greater_London_A_Multi-Scale_Urban_Morphology_Analysis"
+    image: "about/street-perception-on-housing-price.jpg"
+    link: "https://doi.org/10.3390/ijgi12060249"
   - title: "Spatial Configuration of Chinese Gardens"
     title_zh: "中国园林空间配置"
-    image: "about/spatial-configuration-of-chinese-gardens.png"
-    link: "https://www.researchgate.net/publication/362762370_Cultural_impacts_on_traditional_Chinese_garden_design_A_configurational_comparison_between_traditional_Chinese_imperial_and_private_gardens_using_space_syntax"
+    image: "about/spatial-configuration-of-chinese-gardens.jpg"
+    link: "https://discovery.ucl.ac.uk/id/eprint/10154624/"
 
 profile:
   align: right

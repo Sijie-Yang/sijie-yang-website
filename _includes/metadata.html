@@ -53,23 +53,35 @@
 {%- endif -%}
 
 {%- if site.serve_og_meta %}
+    {%- comment -%} Share preview image: page.og_image (path or URL) or site.og_image; relative paths become absolute. {%- endcomment -%}
+    {%- assign og_img = page.og_image | default: site.og_image -%}
+    {%- if og_img -%}
+        {%- unless og_img contains '://' -%}
+            {%- assign og_img = og_img | prepend: '/' | replace: '//', '/' | prepend: site.baseurl | prepend: site.url -%}
+        {%- endunless -%}
+    {%- endif -%}
+    {%- if page.url == '/' or page.title == nil or page.title == '' or page.title == 'blank' -%}
+        {%- assign og_title = title -%}
+    {%- else -%}
+        {%- capture og_title -%}{{ page.title }} | {{ title }}{%- endcapture -%}
+    {%- endif %}
     <!-- OpenGraph -->
     <meta property="og:site_name" content="{{ title }}" />
     <meta property="og:type" content="{%- if is_blog_post -%}article{%- else -%}website{%- endif -%}" />
-    <meta property="og:title" content="{%- if page.title -%}{{ title }} | {{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
+    <meta property="og:title" content="{{ og_title | strip_html | escape }}" />
     <meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}" />
-    <meta property="og:description" content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
-    {% if page.og_image or site.og_image -%}
-    <meta property="og:image" content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" />
+    <meta property="og:description" content="{%- if page.description -%}{{ page.description | strip_html | escape }}{%- else -%}{{ site.description | strip_html | strip | escape }}{%- endif -%}" />
+    {% if og_img -%}
+    <meta property="og:image" content="{{ og_img }}" />
     {%- endif %}
     <meta property="og:locale" content="{{ site.lang }}" />
 
     <!-- Twitter card -->
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="{%- if page.title -%}{{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
-    <meta name="twitter:description" content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
-    {% if page.og_image or site.og_image -%}
-    <meta name="twitter:image" content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" />
+    <meta name="twitter:card" content="{%- if page.og_image -%}summary_large_image{%- else -%}summary{%- endif -%}" />
+    <meta name="twitter:title" content="{{ og_title | strip_html | escape }}" />
+    <meta name="twitter:description" content="{%- if page.description -%}{{ page.description | strip_html | escape }}{%- else -%}{{ site.description | strip_html | strip | escape }}{%- endif -%}" />
+    {% if og_img -%}
+    <meta name="twitter:image" content="{{ og_img }}" />
     {%- endif %}
     {% if site.twitter_username -%}
     <meta name="twitter:site" content="@{{ site.twitter_username }}" />

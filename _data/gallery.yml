@@ -480,7 +480,7 @@ events:
       - image: "260126_2.jpg"
         caption: "with AAAI logo"
         caption_zh: "与 AAAI 标志"
-      - image: "260126_3.png"
+      - image: "260126_3.jpg"
         caption: "AAAI poster session with Filip"
         caption_zh: "与 Filip 在 AAAI 海报环节"
   - date: "2026-01-22"

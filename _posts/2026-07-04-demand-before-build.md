@@ -3,6 +3,7 @@ layout: post_bilingual
 title: Confirm Demand Before You Build Anything
 title_zh: 在构建任何事物之前，先确认需求
 title_en: Confirm Demand Before You Build Anything
+og_image: /assets/img/blog/substack-2026-07-04/cover.png
 date: 2026-07-04
 description: Action without confirmed demand builds in the wrong direction — research the audience first, then align the product in a continuous loop.
 description_zh: 没有确认需求就行动，方向必然错位——先调研目标人群，再在循环中让产品与真实需求对齐。
