@@ -3,8 +3,8 @@ layout: page
 title: publications
 title_zh: 论文
 permalink: /publications/
-description: publications in reversed chronological order.
-description_zh: 按时间倒序排列的发表论文。
+description: Journal articles, conference papers and preprints.
+description_zh: 期刊论文、会议论文与预印本。
 bilingual: true
 default_lang: en
 nav: true

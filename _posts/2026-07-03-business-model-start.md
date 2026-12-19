@@ -3,6 +3,7 @@ layout: post_bilingual
 title: How to Start Your Business Model
 title_zh: 如何开始你的商业模型
 title_en: How to Start Your Business Model
+og_image: /assets/img/blog/substack-2026-07-03/cover.png
 date: 2026-07-03
 description: The path from idea to scale is not build-first — it is demand discovery, paid MVP proof, then replication.
 description_zh: 从想法到规模化的路径不是先造再卖，而是发现最痛的需求、用 MVP 拿到付费证据，再复制放大。

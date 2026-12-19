@@ -62,9 +62,9 @@ max_width: 800px
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org Person JSON-LD in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: /assets/img/profile_2026.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -203,6 +203,7 @@ kramdown:
 include: ['_pages']
 exclude:
   - bin
+  - _originals
   - Gemfile
   - Gemfile.lock
   - vendor
@@ -236,6 +237,11 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # Self-hosted paper PDFs stay in the sitemap so Google Scholar can find and index them
+  - scope:
+      path: "assets/pdf"
+    values:
+      sitemap: true
 
 # -----------------------------------------------------------------------------
 # Jekyll Minifier

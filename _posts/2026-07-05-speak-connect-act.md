@@ -3,6 +3,7 @@ layout: post_bilingual
 title: Dare to Speak, Connect, and Act
 title_zh: 敢于发声，敢于链接，敢于行动
 title_en: Dare to Speak, Connect, and Act
+og_image: /assets/img/blog/substack-2026-07-05/cover.png
 date: 2026-07-05
 description: Silence is gold for how you treat people — but in the internet era, unspoken dreams disappear in the noise. Speak, connect, then act.
 description_zh: 沉默是金说的是为人谨慎，不是不为事发声。互联网时代：发声、链接、行动，环环相扣。
