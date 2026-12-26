@@ -17,6 +17,10 @@ horizontal: false
 ---
 
 <!-- pages/projects.md -->
+<div class="funding-note" id="funding">
+  <p class="lang-content" data-lang="en"><strong>Open to research funding.</strong> I am looking for support to continue and scale the projects below, including open tools such as <a href="https://github.com/Sijie-Yang/SP-Survey">SP-Survey</a>. I welcome research grants, industry-sponsored research, compute or data support, and joint funding applications. If your interests align, please get in touch at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  <p class="lang-content" data-lang="zh"><strong>欢迎科研资助。</strong>我正在为以下项目寻求支持，以持续推进并扩大规模，包括 <a href="https://github.com/Sijie-Yang/SP-Survey">SP-Survey</a> 等开放工具。欢迎科研基金、企业合作研究、算力或数据支持，以及联合申请基金。如方向契合，欢迎邮件联系 <a href="mailto:{{ site.email }}">{{ site.email }}</a>。</p>
+</div>
 <div class="projects">
   <div class="category-filter">
     <button class="filter-btn active" data-category="all">
@@ -115,6 +119,18 @@ horizontal: false
     border-color: var(--global-hover-color);
   }
   
+  .funding-note {
+    border-left: 3px solid var(--global-theme-color);
+    padding: 0.5rem 0 0.5rem 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    scroll-margin-top: 5rem;
+  }
+
+  .funding-note p {
+    margin-bottom: 0;
+  }
+
   .category-section {
     margin-bottom: 3rem;
     clear: both;

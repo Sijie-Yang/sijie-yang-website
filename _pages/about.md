@@ -80,7 +80,7 @@ content_zh: |
   - **强化学习（Reinforcement Learning）：** 支持自适应、优化的城市决策。
   - **时空建模（Spatiotemporal Modeling）：** 跨尺度、跨时间捕捉复杂地理模式。
 
-  了解研究方向 → [Horizon](/horizon/)。
+  了解研究方向 → [Horizon](/horizon/)。我也在为这些项目寻求科研资助与合作 → [Projects](/projects/#funding)。
 ---
 I am Peter Sijie Yang (杨斯捷, pronounced *"See-jay Yahng"*; published as Sijie Yang), a PhD student at Urban Analytics Lab, Department of Architecture, National University of Singapore, where my PhD supervisor is Prof. Filip Biljecki. I hold an MSc in Space Syntax from University College London, a Master of Computer and Information Technology (MCIT) from the University of Pennsylvania, and a Bachelor of Architecture from Chongqing University.
 
@@ -101,4 +101,4 @@ I am also actively exploring cutting-edge computational methods to advance urban
 - **Reinforcement Learning:** Enabling adaptive and optimized urban decision-making.
 - **Spatiotemporal Modeling:** Capturing complex geographic patterns across scales and time.
 
-See where this is heading → [Horizon](/horizon/).
+See where this is heading → [Horizon](/horizon/). I am also open to research funding and collaboration for these projects → [Projects](/projects/#funding).
